@@ -77,9 +77,9 @@ export default async function Home() {
             <div className="mb-16 grid gap-8 border-b border-abyss/20 pb-10 lg:grid-cols-[0.85fr_1.15fr] lg:items-end">
               <div>
                 <p className="section-label text-abyss/55!"><span>02</span> The lineup</p>
-                <h2 className="mt-5 font-display text-[clamp(3.7rem,9vw,9rem)] font-black uppercase leading-[0.72] tracking-[-0.075em]">
+                <h2 className="mt-5 font-display text-[clamp(3.7rem,9vw,9rem)] font-black uppercase leading-[0.77] tracking-[-0.045em]">
                   Pick your
-                  <em className="block font-serif font-normal text-signal">weapon.</em>
+                  <em className="block font-accent font-medium italic text-signal">weapon.</em>
                 </h2>
               </div>
               <p className="max-w-xl justify-self-end text-base leading-7 text-abyss/65 sm:text-lg">
@@ -120,7 +120,7 @@ export default async function Home() {
                   </div>
 
                   <div className="flex flex-1 flex-col p-6 sm:p-8">
-                    <h3 className="font-display text-4xl font-black uppercase leading-none tracking-[-0.05em] sm:text-5xl">{product.name}</h3>
+                    <h3 className="font-display text-4xl font-black uppercase leading-none tracking-[-0.025em] sm:text-5xl">{product.name}</h3>
                     <p className="mt-5 max-w-sm text-sm leading-6 text-abyss/60">{product.description}</p>
 
                     <dl className="mt-8 grid grid-cols-2 border-l border-t border-abyss/15 font-mono text-[9px] uppercase tracking-[0.12em]">
@@ -156,9 +156,9 @@ export default async function Home() {
           <div className="mx-auto grid max-w-[1600px] gap-16 lg:grid-cols-[0.9fr_1.1fr] lg:gap-24">
             <div>
               <p className="section-label"><span>03</span> Our origin</p>
-              <h2 className="mt-7 font-display text-[clamp(4rem,9vw,9rem)] font-black uppercase leading-[0.73] tracking-[-0.075em]">
+              <h2 className="mt-7 font-display text-[clamp(4rem,9vw,9rem)] font-black uppercase leading-[0.77] tracking-[-0.045em]">
                 Born north.
-                <em className="block font-serif font-normal text-tide">Awake here.</em>
+                <em className="block font-accent font-medium italic text-tide">Awake here.</em>
               </h2>
             </div>
 
@@ -189,7 +189,7 @@ export default async function Home() {
             <div className="mb-14 flex flex-col gap-8 border-b border-abyss/20 pb-8 sm:flex-row sm:items-end sm:justify-between">
               <div>
                 <p className="section-label text-abyss/55!"><span>04</span> Field footage</p>
-                <h2 className="mt-4 font-display text-[clamp(4rem,10vw,10rem)] font-black uppercase leading-[0.72] tracking-[-0.08em]">Gallery</h2>
+                <h2 className="mt-4 font-display text-[clamp(4rem,10vw,10rem)] font-black uppercase leading-[0.76] tracking-[-0.05em]">Gallery</h2>
               </div>
               <p className="max-w-sm font-mono text-[10px] font-bold uppercase leading-5 tracking-[0.12em] text-abyss/60">
                 Upload official product and Egyptian riding media from the dashboard.
@@ -250,8 +250,8 @@ export default async function Home() {
             <div className="grid gap-10 lg:grid-cols-[0.72fr_1.28fr]">
               <div>
                 <p className="section-label text-abyss/55!"><span>05</span> Rider reports</p>
-                <h2 className="mt-5 font-display text-6xl font-black uppercase leading-[0.78] tracking-[-0.065em] sm:text-8xl">
-                  Real stories.<br /><em className="font-serif font-normal text-signal">Coming soon.</em>
+                <h2 className="mt-5 font-display text-6xl font-black uppercase leading-[0.82] tracking-[-0.04em] sm:text-8xl">
+                  Real stories.<br /><em className="font-accent font-medium italic text-signal">Coming soon.</em>
                 </h2>
                 <p className="mt-8 max-w-sm text-sm leading-6 text-abyss/55">
                   These entries are deliberately labeled placeholders. Replace them with approved customer testimonials before launch.
@@ -263,7 +263,7 @@ export default async function Home() {
                   <article key={testimonial.name} className="grid gap-8 border-b border-r border-abyss/20 p-6 sm:grid-cols-[80px_1fr] sm:p-10">
                     <span className="font-mono text-[10px] font-black tracking-[0.14em] text-signal">0{index + 1} / SAMPLE</span>
                     <div>
-                      <blockquote className="font-serif text-2xl italic leading-[1.25] sm:text-4xl">“{testimonial.quote}”</blockquote>
+                      <blockquote className="font-body text-2xl font-medium leading-[1.25] tracking-[-0.025em] sm:text-4xl">“{testimonial.quote}”</blockquote>
                       <div className="mt-8 border-t border-abyss/15 pt-4 font-mono text-[10px] font-bold uppercase tracking-[0.13em]">
                         <strong>{testimonial.name}</strong>
                         <span className="mt-1 block text-abyss/45">{testimonial.detail}</span>
@@ -295,8 +295,8 @@ export default async function Home() {
         <div className="relative mx-auto max-w-[1600px]">
           <p className="section-label"><span>06</span> Start the conversation</p>
           <div className="mt-10 grid gap-10 border-b border-white/15 pb-16 lg:grid-cols-[1fr_auto] lg:items-end">
-            <h2 className="font-display text-[clamp(4.8rem,13vw,13rem)] font-black uppercase leading-[0.67] tracking-[-0.085em]">
-              Ready to<br /><em className="font-serif font-normal text-tide">ride?</em>
+            <h2 className="font-display text-[clamp(4.8rem,13vw,13rem)] font-black uppercase leading-[0.72] tracking-[-0.045em]">
+              Ready to<br /><em className="font-accent font-medium italic text-tide">ride?</em>
             </h2>
             <a className="mb-2 grid h-28 w-28 place-items-center rounded-full border border-tide bg-tide text-center font-mono text-[10px] font-black uppercase tracking-[0.11em] text-abyss transition-transform hover:rotate-[-8deg] hover:scale-105 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-tide sm:h-36 sm:w-36" href={whatsapp} target="_blank" rel="noreferrer">
               Open<br />WhatsApp<br /><Arrow />

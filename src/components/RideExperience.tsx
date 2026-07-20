@@ -233,11 +233,11 @@ export default function RideExperience({
         <div className="ride-fade pointer-events-none absolute inset-x-0 top-0 z-20 mx-auto h-full max-w-[1600px] px-5 pt-28 sm:px-8 sm:pt-32 lg:px-12 lg:pt-36">
           <div className="max-w-[48rem]">
             <p className="section-label"><span>01</span> Official provider in Egypt</p>
-            <h1 className="mt-6 font-display text-[clamp(4.8rem,11.7vw,12rem)] font-black uppercase leading-[0.67] tracking-[-0.085em]">
+            <h1 className="mt-6 font-display text-[clamp(4.8rem,11.7vw,12rem)] font-black uppercase leading-[0.72] tracking-[-0.045em]">
               {headlineParts.length === 2 ? (
                 <>
                   {headlineParts[0].trim()}<br />
-                  <em className="font-serif font-normal text-tide">future</em><br />
+                  <em className="font-accent font-medium italic text-tide">future</em><br />
                   {headlineParts[1].trim()}
                 </>
               ) : (
@@ -290,19 +290,19 @@ export default function RideExperience({
       <div className="pointer-events-none absolute inset-0 z-20 mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
         <article className="absolute left-5 top-[112svh] w-[min(86vw,34rem)] border-l-2 border-tide bg-abyss/82 p-6 backdrop-blur-md sm:left-8 sm:p-8 lg:left-12">
           <p className="section-label"><span>01</span> Control</p>
-          <h2 className="mt-5 font-display text-5xl font-black uppercase leading-[0.8] tracking-[-0.06em] sm:text-7xl">No waves.<br />No waiting.</h2>
+          <h2 className="mt-5 font-display text-5xl font-black uppercase leading-[0.84] tracking-[-0.035em] sm:text-7xl">No waves.<br />No waiting.</h2>
           <p className="mt-5 max-w-sm text-sm leading-6 text-foam/55">Instant electric response and a direct connection to the water.</p>
         </article>
 
         <article className="absolute right-5 top-[202svh] w-[min(86vw,34rem)] border-r-2 border-tide bg-abyss/82 p-6 text-right backdrop-blur-md sm:right-8 sm:p-8 lg:right-12">
           <p className="section-label justify-end"><span>02</span> Energy</p>
-          <h2 className="mt-5 font-display text-5xl font-black uppercase leading-[0.8] tracking-[-0.06em] sm:text-7xl">Charge.<br />Drop. Ride.</h2>
+          <h2 className="mt-5 font-display text-5xl font-black uppercase leading-[0.84] tracking-[-0.035em] sm:text-7xl">Charge.<br />Drop. Ride.</h2>
           <p className="ml-auto mt-5 max-w-sm text-sm leading-6 text-foam/55">Swappable battery systems and local support keep the next session close.</p>
         </article>
 
         <article className="absolute left-5 top-[282svh] w-[min(86vw,40rem)] border-l-2 border-signal bg-abyss/82 p-6 backdrop-blur-md sm:left-8 sm:p-8 lg:left-12">
           <p className="section-label"><span>03</span> Egypt</p>
-          <h2 className="mt-5 font-display text-5xl font-black uppercase leading-[0.8] tracking-[-0.06em] sm:text-7xl">One coast.<br />Endless lines.</h2>
+          <h2 className="mt-5 font-display text-5xl font-black uppercase leading-[0.84] tracking-[-0.035em] sm:text-7xl">One coast.<br />Endless lines.</h2>
           <p className="mt-5 max-w-md text-sm leading-6 text-foam/55">Awake technology, supplied and serviced by the official provider in Egypt.</p>
         </article>
       </div>
